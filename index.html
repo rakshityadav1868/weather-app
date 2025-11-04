@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="heading">Weather App</h1>
+
+      <div class="search-section">
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Search for a city..."
+        />
+        <button class="search-button">Search</button>
+      </div>
+
+      <div class="weather-card">
+        <div class="weather-icon">☀️</div>
+        <div class="temperature">25°C</div>
+        <div class="description">Sunny</div>
+        <div class="location">New Delhi, India</div>
+      </div>
+
+      <div class="info-row">
+        <div class="info-item">
+          <div class="info-label">Humidity</div>
+          <div class="info-value">65%</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">Wind Speed</div>
+          <div class="info-value">12 km/h</div>
+        </div>
+      </div>
+
+      <div class="forecast-section">
+        <h2 class="forecast-heading">5-Day Forecast</h2>
+        <div class="forecast-cards">
+          <div class="forecast-card">
+            <div class="forecast-day">Mon</div>
+            <div class="forecast-icon">☀️</div>
+            <div class="forecast-temp">26°C</div>
+          </div>
+          <div class="forecast-card">
+            <div class="forecast-day">Tue</div>
+            <div class="forecast-icon">⛅</div>
+            <div class="forecast-temp">24°C</div>
+          </div>
+          <div class="forecast-card">
+            <div class="forecast-day">Wed</div>
+            <div class="forecast-icon">🌧️</div>
+            <div class="forecast-temp">22°C</div>
+          </div>
+          <div class="forecast-card">
+            <div class="forecast-day">Thu</div>
+            <div class="forecast-icon">☁️</div>
+            <div class="forecast-temp">23°C</div>
+          </div>
+          <div class="forecast-card">
+            <div class="forecast-day">Fri</div>
+            <div class="forecast-icon">☀️</div>
+            <div class="forecast-temp">25°C</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
